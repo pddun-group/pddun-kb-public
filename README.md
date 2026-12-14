@@ -20,8 +20,10 @@
 | 分类 | 文档 |
 |---|---|
 | 智能体与数字员工口径 | [agents.md](agents.md) |
+| 获客智能体公开角色与链路 | [agents-roles/acquisition-agents-public.md](agents-roles/acquisition-agents-public.md) |
 | 行业解决方案 | [solutions.md](solutions.md) |
 | 成功案例与样板方向 | [cases.md](cases.md) |
+| 公开问答汇总（FAQ） | [faq/public-faq.md](faq/public-faq.md) |
 | 行业情报日报 | [industry-reports/ai-agent-intel-20261120.md](industry-reports/ai-agent-intel-20261120.md) |
 
 ## 集团 13 站矩阵（公开导航口径）
